@@ -24,7 +24,7 @@ classifiers = [
 ]
 requires-python = ">=3.12"
 dependencies = [
-    "httpx>=0.28.1",
+    "httpx>=0.29.0",
     "pydantic>=2.14.4",
     "pydantic-settings>=2.16.4",
 ]
@@ -33,13 +33,13 @@ dependencies = [
 dev = [
     "codespell>=2.4.3",
     "covdefaults>=2.3.0",
-    "coverage>=7.18.0",
+    "coverage>=7.18.1",
     "mypy>=2.5.0",
     "prek>=0.6.2",
     "pytest>=9.2.0",
     "pytest-asyncio>=1.5.0",
     "pytest-cov>=7.1.0",
-    "pytest-httpx>=0.36.2",
+    "pytest-httpx>=1.0.0",
     "ruff>=0.17.8",
     "yamllint>=1.38.0",
 ]
