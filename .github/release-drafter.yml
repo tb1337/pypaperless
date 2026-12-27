@@ -6,6 +6,11 @@ change-template: "- $CHANGE_TITLE @$CHANGE_AUTHOR ($CHANGE_REFERENCE)"
 exclude-labels:
   - "skip-changelog"
 
+# Renovate opens one PR per version; list each dependency once, with its final version.
+group-changes:
+  - pattern: '/Update dependency (?<group>\S+) to (?<version>\S+)/'
+    title-template: "⬆️ Update dependency $GROUP to $LAST_VERSION"
+
 categories:
   - title: "🚨 Breaking changes"
     labels:
