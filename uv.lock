@@ -843,7 +843,7 @@ docs = [
 
 [package.metadata]
 requires-dist = [
-    { name = "httpx", specifier = ">=0.29.0" },
+    { name = "httpx", specifier = ">=0.28.1" },
     { name = "pydantic", specifier = ">=2.14.4" },
     { name = "pydantic-settings", specifier = ">=2.16.4" },
 ]
