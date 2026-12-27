@@ -104,6 +104,18 @@
         "skip-changelog"
       ],
       "rangeStrategy": "pin"
+    },
+    {
+      "description": "Home Assistant pins these packages exactly. Raising our lower bound past its pin makes pypaperless uninstallable there, so only the lock file is updated.",
+      "matchManagers": [
+        "pep621"
+      ],
+      "matchDepNames": [
+        "httpx",
+        "pydantic",
+        "pydantic-settings"
+      ],
+      "rangeStrategy": "update-lockfile"
     }
   ]
 }
